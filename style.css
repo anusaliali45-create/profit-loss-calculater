@@ -1,0 +1,177 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* 3D Glass Container */
+.container {
+    max-width: 1000px;
+    width: 95%;
+    padding: 25px;
+    border-radius: 20px;
+    backdrop-filter: blur(20px);
+    background: rgba(255, 255, 255, 0.1);
+    box-shadow: 
+        0 20px 40px rgba(0,0,0,0.2),
+        inset 0 0 20px rgba(255,255,255,0.1);
+    border: 1px solid rgba(255,255,255,0.2);
+    transform: perspective(1000px) rotateX(2deg);
+    transition: 0.4s ease;
+}
+
+.container:hover {
+    transform: perspective(1000px) rotateX(0deg) scale(1.01);
+}
+
+h1 {
+    text-align: center;
+    color: #ebc4c4;
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+}
+
+/* Form Section */
+.form-section {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+    
+}
+
+#type {
+    color: black;
+}
+/* Stylish Inputs */
+input, select {
+    flex: 1;
+    padding: 12px 14px;
+    border-radius: 12px;
+    border: none;
+    outline: none;
+    font-size: 15px;
+    background: rgba(255,255,255,0.2);
+    color: #fff;
+    transition: 0.3s ease;
+    box-shadow: inset 0 4px 10px rgba(0,0,0,0.1);
+}
+
+input::placeholder {
+    color: rgba(255,255,255,0.7);
+}
+
+input:focus, select:focus {
+    background: rgba(255,255,255,0.3);
+    transform: scale(1.03);
+    box-shadow: 0 0 10px rgba(255,255,255,0.3);
+}
+input:hover {
+    transform: translateY(-3px) scale(1.05);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.4);
+}
+
+/* 3D Button */
+button {
+    padding: 12px 20px;
+    border-radius: 12px;
+    border: none;
+    background: linear-gradient(135deg, #24c7f4, #237deb);
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+    box-shadow: 0 8px 20px rgba(164, 153, 153, 0.3);
+}
+
+button:hover {
+    transform: translateY(-3px) scale(1.05);
+    box-shadow: 0 12px 25px rgba(1, 1, 1, 0.4);
+    background: linear-gradient(135deg, #43e97b, #38f9d7);
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+/* Table Styling */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    overflow: hidden;
+    border-radius: 15px;
+    background: rgba(228, 163, 163, 0.15);
+    backdrop-filter: blur(10px);
+}
+
+th {
+    background: rgba(0,0,0,0.4);
+    color: #f2ebeb;
+    padding: 12px;
+    font-size: 16px;
+}
+
+td {
+    padding: 12px;
+    text-align: center;
+    color: #f2ebeb;
+    transition: 0.3s;
+}
+
+tr {
+    transition: 0.3s ease;
+}
+
+tr:hover {
+    background: rgba(157, 141, 141, 0.2);
+    transform: scale(1.01);
+}
+
+/* Summary Cards (3D Glass Cards) */
+.summary {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 25px;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.card {
+    flex: 1;
+    padding: 18px;
+    border-radius: 15px;
+    text-align: center;
+    font-weight: bold;
+    color: #fff;
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(15px);
+    box-shadow: 
+        0 10px 25px rgba(34, 33, 33, 0.25),
+        inset 0 0 10px rgba(255,255,255,0.1);
+    transition: 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px) scale(1.03);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.4);
+}
+
+.profit {
+    color: #19f19e;
+    text-shadow: 0 0 8px rgba(0,255,157,0.8);
+}
+
+.loss {
+    color: #ff4d6d;
+    text-shadow: 0 0 8px rgba(248, 86, 115, 0.8);
+}
